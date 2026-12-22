@@ -338,7 +338,7 @@ Key Status:
 
 ```bash
 # Navigate to the skill directory
-cd /home/bleaknarratives/The-Werkz/vibe-sync
+cd ~/The-Werkz/vibe-sync
 
 # Install dependencies
 pip install pyyaml cryptography click psutil

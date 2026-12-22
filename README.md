@@ -54,7 +54,7 @@ vibe sync start --interval 300
 
 ```bash
 # Clone or copy the vibe-sync directory
-cd /home/bleaknarratives/The-Werkz/vibe-sync
+cd ~/The-Werkz/vibe-sync
 
 # Install dependencies
 pip install pyyaml cryptography click psutil

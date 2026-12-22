@@ -92,7 +92,7 @@ vibe skill install vibe-sync
 vibe skill enable vibe-sync
 
 # Method 2: Manual installation
-cd /home/bleaknarratives/The-Werkz/vibe-sync
+cd ~/The-Werkz/vibe-sync
 vibe skill install .
 vibe skill enable vibe-sync
 
